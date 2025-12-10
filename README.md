@@ -89,16 +89,6 @@ KNN-wave_Regression/
 
 ---
 
-## ❤️ Acknowledgements
-
-This project uses:
-
-- `scikit-learn`  
-- `matplotlib`  
-- `mglearn`
-
----
-
 <p align="center">
   <strong> 🔥📘💻 More Codes and Tutorials are available at:</strong><br>
   <a href="https://github.com/sajjadbaghaee">
