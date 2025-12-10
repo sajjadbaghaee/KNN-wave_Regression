@@ -3,6 +3,8 @@
 This repository contains a **comprehensive, well-annotated Jupyter Notebook** that walks through **K-Nearest Neighbors (KNN) Regression** from intuition to full model selection.  
 It is designed for students, researchers, and ML practitioners who want a **clear, visual, and mathematical understanding** of how KNN regression works.
 
+GitHub Repository:  
+👉 **https://github.com/sajjadbaghaee/KNN-wave_Regression**
 ---
 
 ## 📌 Overview
@@ -83,7 +85,6 @@ KNN-wave_Regression/
 │
 ├── knn_regression_notebook.ipynb      # Main tutorial notebook
 ├── README.md                          # Project documentation
-└── requirements.txt                   # Optional dependencies file
 ```
 
 ---
